@@ -102,13 +102,13 @@ arches:
     name: nss-util
     evr: 3.124.0-7.el10
     sourcerpm: nss-3.124.0-7.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/openssl-devel-3.5.9-1.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/openssl-devel-3.5.9-2.el10.x86_64.rpm
     repoid: appstream
-    size: 4423172
-    checksum: sha256:d9244d8c2f676273acaf88a4c059e2cf3a0ba92fd0d2e733ecf920b2552f9211
+    size: 4426389
+    checksum: sha256:edfd3eaea599f988f96a780a38a0bd22ad57d4f248e5b21c491b66dc15762738
     name: openssl-devel
-    evr: 1:3.5.9-1.el10
-    sourcerpm: openssl-3.5.9-1.el10.src.rpm
+    evr: 1:3.5.9-2.el10
+    sourcerpm: openssl-3.5.9-2.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/AppStream/x86_64/os/Packages/policycoreutils-python-utils-3.11-1.el10.noarch.rpm
     repoid: appstream
     size: 47524
@@ -284,13 +284,27 @@ arches:
     name: lksctp-tools
     evr: 1.0.21-1.el10
     sourcerpm: lksctp-tools-1.0.21-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/openssl-3.5.9-1.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/openssl-3.5.9-2.el10.x86_64.rpm
     repoid: baseos
-    size: 1332882
-    checksum: sha256:2c9b63c93997a2e259c8d31ef84fb2514dba7dab8adcb39e9dc79cf37e9be9d6
+    size: 1332903
+    checksum: sha256:29cf71792f276b0fe99eae67f36c5ea6df79300b2bd7f19bcd8b0c86cedd160d
     name: openssl
-    evr: 1:3.5.9-1.el10
-    sourcerpm: openssl-3.5.9-1.el10.src.rpm
+    evr: 1:3.5.9-2.el10
+    sourcerpm: openssl-3.5.9-2.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/openssl-fips-provider-3.5.9-2.el10.x86_64.rpm
+    repoid: baseos
+    size: 833762
+    checksum: sha256:903df8c5955c005212d63669d40f30ce5b1a56d0c720c5ca9412b1868927fc16
+    name: openssl-fips-provider
+    evr: 1:3.5.9-2.el10
+    sourcerpm: openssl-3.5.9-2.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/openssl-libs-3.5.9-2.el10.x86_64.rpm
+    repoid: baseos
+    size: 2373612
+    checksum: sha256:435a2af2f5b592320dde2616b11f1834575073334fe8388d5cfef1cee460c6f5
+    name: openssl-libs
+    evr: 1:3.5.9-2.el10
+    sourcerpm: openssl-3.5.9-2.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/pkgconf-2.1.0-3.el10.x86_64.rpm
     repoid: baseos
     size: 45652
@@ -523,12 +537,12 @@ arches:
     checksum: sha256:0b389aa4ac3d18c9514040df8a0bf50cc2bf1de97f2e21fc9effa72c79ad9ae3
     name: lksctp-tools
     evr: 1.0.21-1.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/openssl-3.5.9-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/openssl-3.5.9-2.el10.src.rpm
     repoid: baseos-source
-    size: 54100612
-    checksum: sha256:635df2aea548f463d897854d776abb6adb29050769cb5225ae355ab0ba49979a
+    size: 54165418
+    checksum: sha256:2339369ba117f26c0c60714d125aef588907a4b6bfd6e7003232bff366410762
     name: openssl
-    evr: 1:3.5.9-1.el10
+    evr: 1:3.5.9-2.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/pkgconf-2.1.0-3.el10.src.rpm
     repoid: baseos-source
     size: 346332
