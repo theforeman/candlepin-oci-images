@@ -9,10 +9,6 @@ on:
         required: false
         default: 'master'
   pull_request:
-    paths:
-      - 'images/**'
-      - 'Makefile'
-      - '.github/workflows/integration.yml'
 
 permissions:
   contents: read
