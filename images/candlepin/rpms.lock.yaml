@@ -200,20 +200,20 @@ arches:
     name: avahi-libs
     evr: 0.9~rc2-7.el10
     sourcerpm: avahi-0.9~rc2-7.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/cups-filesystem-2.4.10-18.el10.noarch.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/cups-filesystem-2.4.10-19.el10.noarch.rpm
     repoid: baseos
-    size: 10772
-    checksum: sha256:7f875aed7ed350e9a09eb7151441589874bd0b2073315a3077726205607ca506
+    size: 10040
+    checksum: sha256:686e1f5a9f065da9d071225160fe3362a367623a1863788b5d1fc04462077d4c
     name: cups-filesystem
-    evr: 1:2.4.10-18.el10
-    sourcerpm: cups-2.4.10-18.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/cups-libs-2.4.10-18.el10.x86_64.rpm
+    evr: 1:2.4.10-19.el10
+    sourcerpm: cups-2.4.10-19.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/cups-libs-2.4.10-19.el10.x86_64.rpm
     repoid: baseos
-    size: 265976
-    checksum: sha256:8ad251279d051da8b6c6dd15b5a0bd378edcccd7dbcfb75160575a5c65615d21
+    size: 265676
+    checksum: sha256:1b89a7fe3904f79ab94a983e53fda12455f4f33337251bf393417130ca0b136c
     name: cups-libs
-    evr: 1:2.4.10-18.el10
-    sourcerpm: cups-2.4.10-18.el10.src.rpm
+    evr: 1:2.4.10-19.el10
+    sourcerpm: cups-2.4.10-19.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/dbus-1.14.10-6.el10.x86_64.rpm
     repoid: baseos
     size: 3201
@@ -368,20 +368,20 @@ arches:
     name: rpm-plugin-syslog
     evr: 4.19.1.1-29.el10
     sourcerpm: rpm-4.19.1.1-29.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/selinux-policy-42.1.28-1.el10.noarch.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/selinux-policy-42.1.29-1.el10.noarch.rpm
     repoid: baseos
-    size: 61818
-    checksum: sha256:efce0d1548ffd662efad001a459c57e49b99c1384c670f37fa15a83fd98bbf1e
+    size: 58582
+    checksum: sha256:23cb7708b5e38e8024cfb0420255a961c017df93eef7a3f18d59698ee87b6756
     name: selinux-policy
-    evr: 42.1.28-1.el10
-    sourcerpm: selinux-policy-42.1.28-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/selinux-policy-targeted-42.1.28-1.el10.noarch.rpm
+    evr: 42.1.29-1.el10
+    sourcerpm: selinux-policy-42.1.29-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/selinux-policy-targeted-42.1.29-1.el10.noarch.rpm
     repoid: baseos
-    size: 6565812
-    checksum: sha256:8a2123a4273c55e2a98de3df88bb7975356b1a0051b54fa8843bbd09b36517ba
+    size: 6564619
+    checksum: sha256:0157cdb0f57179cf6ad18e435fd741f2e46fccddab9bd6c602df22feca5a76d1
     name: selinux-policy-targeted
-    evr: 42.1.28-1.el10
-    sourcerpm: selinux-policy-42.1.28-1.el10.src.rpm
+    evr: 42.1.29-1.el10
+    sourcerpm: selinux-policy-42.1.29-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/systemd-257-35.el10.x86_64.rpm
     repoid: baseos
     size: 6083032
@@ -477,12 +477,12 @@ arches:
     checksum: sha256:8afbb696db3e970563fa610c62b8a57264cc9e234ab742308a7738e55eba95aa
     name: avahi
     evr: 0.9~rc2-7.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/cups-2.4.10-18.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/cups-2.4.10-19.el10.src.rpm
     repoid: baseos-source
-    size: 8451207
-    checksum: sha256:dee0e8ae7407299abe259da677587bee73417428b11a14b76ecfe076c80a37e1
+    size: 8453352
+    checksum: sha256:c76d43081484dbdf6adadf4b6332c29c066f251380600babc6097c76d151afb1
     name: cups
-    evr: 1:2.4.10-18.el10
+    evr: 1:2.4.10-19.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/dbus-1.14.10-6.el10.src.rpm
     repoid: baseos-source
     size: 1478421
@@ -573,12 +573,12 @@ arches:
     checksum: sha256:23f7ede379296099af9424c00ecd573ec2ffb0ed000f4b27585dc3bae399005d
     name: rpm
     evr: 4.19.1.1-29.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/selinux-policy-42.1.28-1.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/selinux-policy-42.1.29-1.el10.src.rpm
     repoid: baseos-source
-    size: 1319129
-    checksum: sha256:a0c6f84c9f6da13f7e1a1d9fbc418bd8a32f3cc9110a351056a77e2026e05223
+    size: 1316909
+    checksum: sha256:4b636e77b3c7f92bdb90270d7868209737672eae4b23b5917de19bc6a4a31e58
     name: selinux-policy
-    evr: 42.1.28-1.el10
+    evr: 42.1.29-1.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/setools-4.7.1-1.1.el10.src.rpm
     repoid: baseos-source
     size: 428295
