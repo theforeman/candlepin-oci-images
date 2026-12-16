@@ -291,20 +291,6 @@ arches:
     name: openssl
     evr: 1:3.5.10-1.el10
     sourcerpm: openssl-3.5.10-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/openssl-fips-provider-3.5.10-1.el10.x86_64.rpm
-    repoid: baseos
-    size: 835034
-    checksum: sha256:39fa361d36f11d08e03ca34d216b02cd1aa6d85551e71f1ffdde4ca535cc1ee5
-    name: openssl-fips-provider
-    evr: 1:3.5.10-1.el10
-    sourcerpm: openssl-3.5.10-1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/openssl-libs-3.5.10-1.el10.x86_64.rpm
-    repoid: baseos
-    size: 2379427
-    checksum: sha256:55801741ae398e5928923aa1532f37f8f6161366ad5a1535240473cac6bc6d1c
-    name: openssl-libs
-    evr: 1:3.5.10-1.el10
-    sourcerpm: openssl-3.5.10-1.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/pkgconf-2.1.0-3.el10.x86_64.rpm
     repoid: baseos
     size: 45652
@@ -354,20 +340,20 @@ arches:
     name: python3-setools
     evr: 4.7.1-1.1.el10
     sourcerpm: setools-4.7.1-1.1.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-selinux-4.19.1.1-30.el10.x86_64.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-selinux-4.19.1.1-31.el10.x86_64.rpm
     repoid: baseos
-    size: 17458
-    checksum: sha256:37a4b8bc9f9d2c2ad72adfca7cafc73a627a106c80ddff4129628f72b3b0d668
+    size: 17564
+    checksum: sha256:9bd2644eeb5a608dac2629aa5cfa06a9e581f3568f2b7049b9a52c70cc7884b4
     name: rpm-plugin-selinux
-    evr: 4.19.1.1-30.el10
-    sourcerpm: rpm-4.19.1.1-30.el10.src.rpm
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-30.el10.x86_64.rpm
+    evr: 4.19.1.1-31.el10
+    sourcerpm: rpm-4.19.1.1-31.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/rpm-plugin-syslog-4.19.1.1-31.el10.x86_64.rpm
     repoid: baseos
-    size: 18314
-    checksum: sha256:b38a2f4f37ad6b1cc8dd3be05ecbe58ebdd0e446522f072e777ecf42806b1e80
+    size: 18417
+    checksum: sha256:9e6720928f592651e22542a0f1cedb5671f0b7784c494b217000defd473ed87d
     name: rpm-plugin-syslog
-    evr: 4.19.1.1-30.el10
-    sourcerpm: rpm-4.19.1.1-30.el10.src.rpm
+    evr: 4.19.1.1-31.el10
+    sourcerpm: rpm-4.19.1.1-31.el10.src.rpm
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/os/Packages/selinux-policy-42.1.30-1.el10.noarch.rpm
     repoid: baseos
     size: 61032
@@ -567,12 +553,12 @@ arches:
     checksum: sha256:ed90d701d1c774eea5ff1e6d61f287885c8a68f07cfcb26c8da03c0527117d0b
     name: python-distro
     evr: 1.9.0-5.el10
-  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-30.el10.src.rpm
+  - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/rpm-4.19.1.1-31.el10.src.rpm
     repoid: baseos-source
-    size: 6084095
-    checksum: sha256:8a8602c80047c4e42269423923a4af216fa9f4126792a06b4c276318c5e6593a
+    size: 6085291
+    checksum: sha256:f3acebd1cfe1f3c18a7693ce39449a2d7c3f0435da7b6a31f89ddc12f3203ef5
     name: rpm
-    evr: 4.19.1.1-30.el10
+    evr: 4.19.1.1-31.el10
   - url: https://mirror.stream.centos.org/10-stream/BaseOS/source/tree/Packages/selinux-policy-42.1.30-1.el10.src.rpm
     repoid: baseos-source
     size: 1322898
